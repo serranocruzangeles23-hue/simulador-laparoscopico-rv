@@ -1,9 +1,6 @@
 using UnityEngine;
 
 // Crea un aro (anillo) hecho de cubos acomodados en círculo.
-// Así el aro tiene un hueco real y puede entrar en un poste.
-// Ponlo en un objeto vacío con tag "Agarrable". El aro aparece al dar Play
-// (en la escena, sin Play, se dibuja un círculo amarillo de guía).
 [RequireComponent(typeof(Rigidbody))]
 public class AroFisico : MonoBehaviour
 {
@@ -15,7 +12,7 @@ public class AroFisico : MonoBehaviour
 
     void Awake()
     {
-        // largo de cada cubito, con traslape para que no queden huecos
+        // largo de cada cubito, con un poco de traslape para que no queden huecos
         float largo = 2f * Mathf.PI * radio / segmentos * 1.15f;
 
         for (int i = 0; i < segmentos; i++)
